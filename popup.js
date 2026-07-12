@@ -207,6 +207,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('saveBtn').addEventListener('click', saveBookmark);
   document.getElementById('search').addEventListener('input', renderList);
   document.getElementById('exportBtn').addEventListener('click', exportBookmarks);
+  document.getElementById('viewAllBtn').addEventListener('click', () => {
+    chrome.tabs.create({ url: chrome.runtime.getURL('bookmarks.html') });
+  });
 
   document.getElementById('importBtn').addEventListener('click', () => {
     if (data.bookmarks.length === 0 ||

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "JSON Bookmarks",
-  "version": "1.0.0",
+  "name": "Mark85",
+  "version": "1.1.0",
   "description": "Bookmark pages with commentary and tags. Stores everything as JSON with import/export.",
   "permissions": ["activeTab", "storage", "downloads"],
   "action": {
